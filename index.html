@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CFA Level I Sample Questions (Thai Version)</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #004481;
+            --secondary-color: #f4f7f9;
+            --accent-color: #0073cf;
+            --text-color: #333;
+            --success-color: #28a745;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Leelawadee UI';
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--secondary-color);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .topic-section {
+            background: white;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .topic-header {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 20px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .question-card {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .question-text {
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .options {
+            list-style: none;
+            padding: 0;
+        }
+        .options li {
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .options li:hover {
+            background: #edf6ff;
+        }
+        .answer-block {
+            display: none;
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #e9f7ef;
+            border-left: 5px solid var(--success-color);
+            font-size: 0.95rem;
+        }
+        .show-answer-btn {
+            background: none;
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 5px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+        .show-answer-btn:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #777;
+            font-size: 0.8rem;
+        }
+        .math {
+            font-family: 'Courier New', Courier, monospace;
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CFA® Program Level I</h1>
+    <p>ตัวอย่างข้อสอบปรนัย (ฉบับภาษาไทย)</p>
+</header>
+
+<div class="container">
+
+    <div class="topic-section">
+        <div class="topic-header">Ethical and Professional Standards (มาตรฐานทางจริยธรรมและวิชาชีพ)</div>
+        
+        <div class="question-card">
+            <div class="question-text">ข้อ 1. ข้อความใดต่อไปนี้ถูกต้องที่สุด? จริยธรรม (Ethics) สามารถอธิบายได้ว่าคือ:</div>
+            <ul class="options">
+                <li>A. ความมุ่งมั่นในการปฏิบัติตามกฎหมาย</li>
+                <li>B. ความคิดเห็นส่วนบุคคลเกี่ยวกับสิ่งที่ถูกและผิด</li>
+                <li>C. ชุดของหลักการทางศีลธรรมที่ให้แนวทางสำหรับพฤติกรรมของเรา</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ C</strong>: จริยธรรมสามารถอธิบายได้ว่าเป็นชุดของหลักการทางศีลธรรมที่ให้แนวทางในการดำเนินพฤติกรรม ซึ่งหลักการเหล่านี้อาจเป็นหลักการทางศีลธรรมที่ใช้ร่วมกันในชุมชนหรือกลุ่มสังคม
+            </div>
+        </div>
+
+        <div class="question-card">
+            <div class="question-text">ข้อ 2. ข้อความใดถูกต้องที่สุด? ผู้ประกอบวิชาชีพด้านการลงทุนมีหน้าที่รับผิดชอบพิเศษในการปฏิบัติอย่างมีจริยธรรมเนื่องจาก:</div>
+            <ul class="options">
+                <li>A. อุตสาหกรรมนี้มีการควบคุมอย่างเข้มงวด</li>
+                <li>B. พวกเขาได้รับความไว้วางใจให้ปกป้องทรัพย์สินของลูกค้า</li>
+                <li>C. วิชาชีพกำหนดให้ต้องปฏิบัติตามประมวลจริยธรรม</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ B</strong>: ผู้เชี่ยวชาญด้านการลงทุนมีความรับผิดชอบพิเศษเนื่องจากลูกค้าไว้วางใจให้พวกเขาดูแลและปกป้องทรัพย์สินของลูกค้า
+            </div>
+        </div>
+
+        <div class="question-card">
+            <div class="question-text">ข้อ 3. Stewart ได้รับการว่าจ้างจาก Goodner Industries, Inc. เพื่อบริหารกองทุนบำเหน็จบำนาญ หน้าที่ด้านความซื่อสัตย์ (Loyalty), ความรอบคอบ (Prudence), และการดูแลเอาใจใส่ (Care) ของ Stewart นั้นมีต่อใคร:</div>
+            <ul class="options">
+                <li>A. ฝ่ายบริหารของ Goodner</li>
+                <li>B. ผู้เข้าร่วมและผู้รับผลประโยชน์ของแผนบำนาญ Goodner</li>
+                <li>C. ผู้ถือหุ้นของ Goodner</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ B</strong>: ภายใต้มาตรฐาน III(A) Loyalty, Prudence, and Care สมาชิกและผู้สมัครที่บริหารกองทุนบำเหน็จบำนาญของบริษัทมีหน้าที่เหล่านี้ต่อผู้เข้าร่วมและผู้รับผลประโยชน์ของแผนบำนาญ ไม่ใช่ฝ่ายบริหารหรือผู้ถือหุ้นของบริษัท
+            </div>
+        </div>
+    </div>
+
+    <div class="topic-section">
+        <div class="topic-header">Quantitative Methods (วิธีการเชิงปริมาณ)</div>
+        
+        <div class="question-card">
+            <div class="question-text">ข้อ 4. นักลงทุนซื้อหุ้น 100 หุ้นในราคา 34.50 ดอลลาร์สหรัฐต่อหุ้นเมื่อต้นไตรมาส หากนักลงทุนขายหุ้นทั้งหมดในราคา 30.50 ดอลลาร์สหรัฐต่อหุ้นหลังจากได้รับเงินปันผล 51.55 ดอลลาร์สหรัฐเมื่อสิ้นไตรมาส อัตราผลตอบแทนจากการถือครอง (Holding Period Return) ของนักลงทุนจะใกล้เคียงกับค่าใดที่สุด:</div>
+            <ul class="options">
+                <li>A. -13.0 เปอร์เซ็นต์</li>
+                <li>B. -11.6 เปอร์เซ็นต์</li>
+                <li>C. -10.1 เปอร์เซ็นต์</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ C</strong>: คำนวณได้ดังนี้ <br>
+                R = [(3,050 - 3,450) + 51.55] / 3,450 = -10.1% <br>
+                ผลตอบแทนนี้ประกอบด้วย Dividend Yield 1.49% (51.55/3,450) และ Capital Loss -11.59% (-400/3,450)
+            </div>
+        </div>
+
+        <div class="question-card">
+            <div class="question-text">ข้อ 5. Grupo Ignacia ออกหุ้นกู้อายุ 10 ปีเมื่อ 4 ปีที่แล้ว หุ้นกู้จ่ายดอกเบี้ย (Coupon) 10.7% ต่อปีแบบรายครึ่งปี และราคาปัจจุบันคือ 97.50 ต่อนามบัตร 100 หน่วย ค่า YTM (Yield to Maturity) ของหุ้นกู้นี้ใกล้เคียงกับ:</div>
+            <ul class="options">
+                <li>A. 11.28 เปอร์เซ็นต์</li>
+                <li>B. 11.50 เปอร์เซ็นต์</li>
+                <li>C. 11.71 เปอร์เซ็นต์</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ A</strong>: คำนวณโดยใช้ฟังก์ชัน RATE: <br>
+                N = 12 (6 ปีที่เหลือ x 2), PMT = 5.35 (10.7/2), PV = -97.50, FV = 100 <br>
+                จะได้ RATE รายครึ่งปี = 5.64% ดังนั้น YTM ต่อปี = 5.64% x 2 = 11.28%
+            </div>
+        </div>
+
+        <div class="question-card">
+            <div class="question-text">ข้อ 6. ข้อความใดต่อไปนี้เป็นจริงเกี่ยวกับการใช้ Machine Learning (ML):</div>
+            <ul class="options">
+                <li>A. เทคนิคบางอย่างถูกเรียกว่า "Black Box" เนื่องจากอคติของข้อมูล</li>
+                <li>B. ไม่จำเป็นต้องใช้การตัดสินใจของมนุษย์เพราะอัลกอริทึมเรียนรู้อย่างต่อเนื่อง</li>
+                <li>C. ข้อมูลที่ใช้สอน (Training data) อาจถูกเรียนรู้ละเอียดเกินไป ส่งผลให้การทำนายไม่แม่นยำเมื่อใช้กับชุดข้อมูลอื่น</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ C</strong>: สิ่งนี้เรียกว่า Overfitting ซึ่งเกิดขึ้นเมื่อโมเดลเรียนรู้ข้อมูลสอน (Input) และเป้าหมายแม่นยำเกินไปจนรวมเอา "Noise" เข้าไปด้วย ทำให้ไม่สามารถทำนายข้อมูลชุดใหม่ได้อย่างถูกต้อง
+            </div>
+        </div>
+    </div>
+
+    <div class="topic-section">
+        <div class="topic-header">Economics (เศรษฐศาสตร์)</div>
+        <div class="question-card">
+            <div class="question-text">ข้อ 7. บริษัทมีต้นทุนผันแปรทั้งหมด 4 ล้านดอลลาร์ และต้นทุนคงที่ 3 ล้านดอลลาร์ บริษัทจะยังคงอยู่ในตลาดในระยะยาวหากรายได้รวมอย่างน้อยคือ:</div>
+            <ul class="options">
+                <li>A. 3.0 ล้านดอลลาร์</li>
+                <li>B. 4.5 ล้านดอลลาร์</li>
+                <li>C. 7.0 ล้านดอลลาร์</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ C</strong>: ในระยะยาว บริษัทจะอยู่รอดได้หากรายได้รวมเท่ากับหรือมากกว่าต้นทุนรวม (Total Cost = Variable + Fixed = 4 + 3 = 7 ล้านดอลลาร์)
+            </div>
+        </div>
+    </div>
+
+    <div class="topic-section">
+        <div class="topic-header">Corporate Issuers (ผู้ออกตราสารของบริษัท)</div>
+        <div class="question-card">
+            <div class="question-text">ข้อ 10. รูปแบบการจัดตั้งองค์กรใดที่มีความรับผิดชอบของเจ้าของต่อหนี้สินทางธุรกิจน้อยที่สุด?</div>
+            <ul class="options">
+                <li>A. ห้างหุ้นส่วนสามัญ (General partnership)</li>
+                <li>B. บริษัทจำกัด (Private limited company)</li>
+                <li>C. กิจการเจ้าของคนเดียว (Sole proprietorship)</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ B</strong>: ในบริษัทจำกัด ความรับผิดชอบของเจ้าของ (ผู้ถือหุ้น) จะจำกัดอยู่เพียงมูลค่าของส่วนที่ลงทุนเท่านั้น ต่างจากห้างหุ้นส่วนสามัญและเจ้าของคนเดียวที่เจ้าของต้องรับผิดชอบหนี้สินเป็นการส่วนตัวทั้งหมด
+            </div>
+        </div>
+    </div>
+
+    <div class="topic-section">
+        <div class="topic-header">Financial Statement Analysis (การวิเคราะห์งบการเงิน)</div>
+        <div class="question-card">
+            <div class="question-text">ข้อ 14. ภายใต้มาตรฐาน IFRS หากสินค้าคงเหลือเคยถูกปรับลดมูลค่าลงเหลือ 550,000 ปอนด์ แต่ต่อมาพบว่าสินค้าเป็นของสะสมหายากและมีมูลค่าประเมิน 3 ล้านปอนด์ (ราคาทุนเดิมคือ 1,000,000 ปอนด์) สินค้าคงเหลือจะแสดงในงบแสดงฐานะการเงินด้วยมูลค่าเท่าใด:</div>
+            <ul class="options">
+                <li>A. 550,000 ปอนด์</li>
+                <li>B. 1,000,000 ปอนด์</li>
+                <li>C. 3,000,000 ปอนด์</li>
+            </ul>
+            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
+            <div class="answer-block">
+                <strong>คำตอบคือ B</strong>: ภายใต้ IFRS อนุญาตให้กลับรายการปรับลดมูลค่าได้หากมูลค่าสุทธิที่จะได้รับเพิ่มขึ้น แต่ต้องไม่เกิน "ราคาทุนเดิม" (Lower of cost or NRV) ดังนั้นจึงบันทึกได้สูงสุดที่ราคาทุนคือ 1,000,000 ปอนด์
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 CFA Institute. แปลเพื่อการศึกษาเท่านั้น</p>
+    <p>Deployed on GitHub Pages Template</p>
+</footer>
+
+<script>
+    function toggleAnswer(btn) {
+        const answer = btn.nextElementSibling;
+        if (answer.style.display === "block") {
+            answer.style.display = "none";
+            btn.innerText = "ดูเฉลย";
+        } else {
+            answer.style.display = "block";
+            btn.innerText = "ปิดเฉลย";
+        }
+    }
+</script>
+
+</body>
+</html>
