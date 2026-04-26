@@ -3,108 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CFA Level I Sample Questions (Thai Version)</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>CFA® Program Level I - แบบฝึกหัดเตรียมสอบ (ภาษาไทย)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #004481;
-            --secondary-color: #f4f7f9;
-            --accent-color: #0073cf;
-            --text-color: #333;
-            --success-color: #28a745;
+            --cfa-blue: #004481;
+            --cfa-gold: #c5a96e;
+            --light-bg: #f8f9fa;
+            --text-dark: #2d3436;
+            --success: #27ae60;
         }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Leelawadee UI';
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--secondary-color);
+            font-family: 'Sarabun', sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background-color: #f0f2f5;
             margin: 0;
             padding: 0;
         }
         header {
-            background-color: var(--primary-color);
+            background-color: var(--cfa-blue);
             color: white;
-            padding: 2rem 1rem;
+            padding: 3rem 1rem;
             text-align: center;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-bottom: 5px solid var(--cfa-gold);
         }
         .container {
             max-width: 900px;
-            margin: 20px auto;
-            padding: 0 20px;
+            margin: -40px auto 40px;
+            padding: 0 15px;
         }
-        .topic-section {
+        .card {
             background: white;
-            margin-bottom: 30px;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
         }
-        .topic-header {
-            background-color: var(--accent-color);
+        .intro-text {
+            border-left: 4px solid var(--cfa-gold);
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+            color: #555;
+        }
+        .topic-group {
+            margin-top: 3rem;
+        }
+        .topic-title {
+            background: var(--cfa-blue);
             color: white;
-            padding: 15px 20px;
-            font-size: 1.25rem;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+        .question-box {
+            background: #fff;
+            border: 1px solid #e1e4e8;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s;
+        }
+        .question-box:hover {
+            border-color: var(--cfa-gold);
+        }
+        .q-number {
             font-weight: bold;
-            text-transform: uppercase;
+            color: var(--cfa-blue);
+            margin-bottom: 0.5rem;
+            display: block;
         }
-        .question-card {
-            padding: 20px;
-            border-bottom: 1px solid #eee;
-        }
-        .question-text {
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-        .options {
+        .options-list {
             list-style: none;
             padding: 0;
+            margin: 1rem 0;
         }
-        .options li {
+        .options-list li {
             padding: 10px 15px;
+            border: 1px solid #eee;
             margin-bottom: 8px;
-            background: #f9f9f9;
-            border: 1px solid #ddd;
-            border-radius: 4px;
+            border-radius: 6px;
             cursor: pointer;
-            transition: 0.3s;
+            transition: all 0.2s;
         }
-        .options li:hover {
-            background: #edf6ff;
+        .options-list li:hover {
+            background-color: #f0f7ff;
+            border-color: #b3d7ff;
         }
-        .answer-block {
+        .btn-answer {
+            background-color: white;
+            border: 1.5px solid var(--cfa-blue);
+            color: var(--cfa-blue);
+            padding: 8px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            font-family: 'Sarabun', sans-serif;
+        }
+        .btn-answer:hover {
+            background-color: var(--cfa-blue);
+            color: white;
+        }
+        .explanation {
             display: none;
-            margin-top: 15px;
-            padding: 15px;
-            background-color: #e9f7ef;
-            border-left: 5px solid var(--success-color);
+            margin-top: 1rem;
+            padding: 1.2rem;
+            background-color: #eef9f1;
+            border-radius: 8px;
+            border-left: 5px solid var(--success);
             font-size: 0.95rem;
         }
-        .show-answer-btn {
-            background: none;
-            border: 1px solid var(--accent-color);
-            color: var(--accent-color);
-            padding: 5px 15px;
+        .math {
+            font-family: 'Courier New', monospace;
+            background: #f4f4f4;
+            padding: 2px 6px;
             border-radius: 4px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            margin-top: 10px;
-        }
-        .show-answer-btn:hover {
-            background: var(--accent-color);
-            color: white;
+            font-weight: bold;
         }
         footer {
             text-align: center;
-            padding: 40px;
-            color: #777;
-            font-size: 0.8rem;
+            padding: 3rem;
+            background: var(--cfa-blue);
+            color: #ddd;
+            margin-top: 4rem;
         }
-        .math {
-            font-family: 'Courier New', Courier, monospace;
-            background: #eee;
-            padding: 2px 5px;
-            border-radius: 3px;
+        .source-tag {
+            font-size: 0.7rem;
+            color: #ccc;
+            float: right;
         }
     </style>
 </head>
@@ -112,165 +141,505 @@
 
 <header>
     <h1>CFA® Program Level I</h1>
-    <p>ตัวอย่างข้อสอบปรนัย (ฉบับภาษาไทย)</p>
+    <p>สถาบัน CFA® (CFA Institute) [cite: 1]</p>
+    <h2>ตัวอย่างข้อสอบแบบปรนัย (ฉบับแปลไทยสมบูรณ์) [cite: 3]</h2>
 </header>
 
 <div class="container">
+    <div class="card">
+        <h3>เกี่ยวกับโปรแกรม CFA® [cite: 4]</h3>
+        <div class="intro-text">
+            หลักสูตร Chartered Financial Analyst (CFA®) ได้รับการออกแบบมาเพื่อเสริมสร้างความรู้และทักษะที่จำเป็นให้แก่ผู้สมัคร เพื่อให้สามารถแข่งขันและโดดเด่นในอุตสาหกรรมการลงทุนที่มีความซับซ้อนและเปลี่ยนแปลงอยู่เสมอในปัจจุบัน [cite: 5] 
+            เป็นการสอบแบบเรียนรู้ด้วยตนเอง 3 ระดับ ที่ทดสอบพื้นฐานของเครื่องมือการลงทุน, การประเมินมูลค่าบริษัท, การบริหารพอร์ตโฟลิโอ และการวางแผนความมั่งคั่ง [cite: 6] ไม่ว่าคุณจะเป็นผู้ที่ใฝ่ฝันอยากเข้าสู่วิชาชีพหรือเป็นผู้เชี่ยวชาญด้านการลงทุนอยู่แล้ว โปรแกรม CFA มอบเส้นทางสู่การบรรลุเป้าหมายทางวิชาชีพของคุณ [cite: 7]
+        </div>
+        <p><strong>คุณพร้อมสำหรับ Level I หรือยัง?</strong> ลองศึกษาตัวอย่างคำถาม 3 ข้อจากแต่ละหัวข้อในหลักสูตรทั้ง 10 หัวข้อด้านล่างนี้ [cite: 8]</p>
+    </div>
 
-    <div class="topic-section">
-        <div class="topic-header">Ethical and Professional Standards (มาตรฐานทางจริยธรรมและวิชาชีพ)</div>
-        
-        <div class="question-card">
-            <div class="question-text">ข้อ 1. ข้อความใดต่อไปนี้ถูกต้องที่สุด? จริยธรรม (Ethics) สามารถอธิบายได้ว่าคือ:</div>
-            <ul class="options">
-                <li>A. ความมุ่งมั่นในการปฏิบัติตามกฎหมาย</li>
-                <li>B. ความคิดเห็นส่วนบุคคลเกี่ยวกับสิ่งที่ถูกและผิด</li>
-                <li>C. ชุดของหลักการทางศีลธรรมที่ให้แนวทางสำหรับพฤติกรรมของเรา</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ C</strong>: จริยธรรมสามารถอธิบายได้ว่าเป็นชุดของหลักการทางศีลธรรมที่ให้แนวทางในการดำเนินพฤติกรรม ซึ่งหลักการเหล่านี้อาจเป็นหลักการทางศีลธรรมที่ใช้ร่วมกันในชุมชนหรือกลุ่มสังคม
+    <div id="quiz-content">
+        <div class="topic-group">
+            <div class="topic-title">มาตรฐานทางจริยธรรมและวิชาชีพ [cite: 13]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 1 [cite: 14]</span>
+                <p>ข้อความใดต่อไปนี้ถูกต้องที่สุด? "จริยธรรม" (Ethics) สามารถอธิบายได้ว่าคือ: [cite: 15]</p>
+                <ul class="options-list">
+                    <li>A. ความมุ่งมั่นในการปฏิบัติตามกฎหมาย [cite: 16]</li>
+                    <li>B. ความคิดเห็นส่วนตัวของบุคคลเกี่ยวกับสิ่งที่ถูกและผิด [cite: 17]</li>
+                    <li>C. ชุดของหลักการทางศีลธรรมที่ให้แนวทางสำหรับพฤติกรรมของเรา [cite: 18]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> จริยธรรมสามารถอธิบายได้ว่าเป็นชุดของหลักการทางศีลธรรมที่ให้แนวทางในการดำเนินพฤติกรรม หลักการเหล่านี้อาจเป็นสิ่งที่ใช้ร่วมกันในชุมชนหรือกลุ่มสังคม [cite: 207, 208]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 2 [cite: 19]</span>
+                <p>ข้อความใดถูกต้องที่สุด? ผู้ประกอบวิชาชีพด้านการลงทุนมีหน้าที่รับผิดชอบพิเศษในการปฏิบัติอย่างมีจริยธรรมเพราะ: [cite: 20]</p>
+                <ul class="options-list">
+                    <li>A. อุตสาหกรรมนี้มีการควบคุมอย่างเข้มงวด [cite: 21]</li>
+                    <li>B. พวกเขาได้รับความไว้วางใจให้ปกป้องทรัพย์สินของลูกค้า [cite: 22]</li>
+                    <li>C. วิชาชีพกำหนดให้ต้องปฏิบัติตามประมวลจริยธรรมของตน [cite: 23]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> ผู้เชี่ยวชาญด้านการลงทุนมีความรับผิดชอบพิเศษเพราะลูกค้ามอบความไว้วางใจให้พวกเขาดูแลและปกป้องทรัพย์สินของลูกค้า [cite: 210]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 3 [cite: 24]</span>
+                <p>Stewart ได้รับการว่าจ้างจาก Goodner Industries, Inc. เพื่อบริหารกองทุนบำเหน็จบำนาญ หน้าที่ด้านความซื่อสัตย์ (Loyalty), ความรอบคอบ (Prudence) และการดูแลเอาใจใส่ (Care) ของ Stewart นั้นมีต่อใคร: [cite: 25, 26]</p>
+                <ul class="options-list">
+                    <li>A. ฝ่ายบริหารของบริษัท Goodner [cite: 27]</li>
+                    <li>B. ผู้เข้าร่วมและผู้รับผลประโยชน์ของแผนบำนาญ Goodner [cite: 28]</li>
+                    <li>C. ผู้ถือหุ้นของบริษัท Goodner [cite: 29]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> ภายใต้มาตรฐาน III(A) ความซื่อสัตย์ ความรอบคอบ และการดูแลเอาใจใส่ สมาชิกและผู้สมัครที่บริหารกองทุนบำเหน็จบำนาญต้องมีหน้าที่เหล่านี้ต่อผู้เข้าร่วมและผู้รับผลประโยชน์ของแผนบำนาญ ไม่ใช่ฝ่ายบริหารหรือผู้ถือหุ้นของบริษัท [cite: 212]
+                </div>
             </div>
         </div>
 
-        <div class="question-card">
-            <div class="question-text">ข้อ 2. ข้อความใดถูกต้องที่สุด? ผู้ประกอบวิชาชีพด้านการลงทุนมีหน้าที่รับผิดชอบพิเศษในการปฏิบัติอย่างมีจริยธรรมเนื่องจาก:</div>
-            <ul class="options">
-                <li>A. อุตสาหกรรมนี้มีการควบคุมอย่างเข้มงวด</li>
-                <li>B. พวกเขาได้รับความไว้วางใจให้ปกป้องทรัพย์สินของลูกค้า</li>
-                <li>C. วิชาชีพกำหนดให้ต้องปฏิบัติตามประมวลจริยธรรม</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ B</strong>: ผู้เชี่ยวชาญด้านการลงทุนมีความรับผิดชอบพิเศษเนื่องจากลูกค้าไว้วางใจให้พวกเขาดูแลและปกป้องทรัพย์สินของลูกค้า
+        <div class="topic-group">
+            <div class="topic-title">วิธีการเชิงปริมาณ [cite: 30]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 4 [cite: 31]</span>
+                <p>นักลงทุนซื้อหุ้น 100 หุ้นในราคา 34.50 USD ต่อหุ้นเมื่อต้นไตรมาส หากนักลงทุนขายหุ้นทั้งหมดในราคา 30.50 USD ต่อหุ้นหลังจากได้รับเงินปันผล 51.55 USD เมื่อสิ้นไตรมาส อัตราผลตอบแทนจากการถือครอง (Holding Period Return) ของนักลงทุนใกล้เคียงกับ: [cite: 32, 33]</p>
+                <ul class="options-list">
+                    <li>A. -13.0 เปอร์เซ็นต์ [cite: 34]</li>
+                    <li>B. -11.6 เปอร์เซ็นต์ [cite: 35]</li>
+                    <li>C. -10.1 เปอร์เซ็นต์ [cite: 36]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> คำนวณได้ดังนี้: <br>
+                    <span class="math">R = (3,050 - 3,450 + 51.55) / 3,450 = -10.1%</span> <br>
+                    ผลตอบแทนประกอบด้วย Dividend Yield 1.49% (51.55/3,450) และ Capital Loss -11.59% (-400/3,450) [cite: 214, 215]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 5 [cite: 38]</span>
+                <p>Grupo Ignacia ออกหุ้นกู้อายุ 10 ปีเมื่อ 4 ปีที่แล้ว จ่ายดอกเบี้ย (Coupon) 10.7% ต่อปีแบบรายครึ่งปี ราคาปัจจุบันคือ 97.50 MXN ต่อพาร์ 100 MXN ค่า YTM (Yield to Maturity) ของหุ้นกู้นี้ใกล้เคียงกับ: [cite: 39, 40]</p>
+                <ul class="options-list">
+                    <li>A. 11.28 เปอร์เซ็นต์ [cite: 41]</li>
+                    <li>B. 11.50 เปอร์เซ็นต์ [cite: 42]</li>
+                    <li>C. 11.71 เปอร์เซ็นต์ [cite: 43]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> ใช้ฟังก์ชัน RATE ในเครื่องคิดเลข: <br>
+                    n = 12 (6 ปีที่เหลือ x 2), PMT = 5.35 (10.7/2), PV = -97.50, FV = 100 <br>
+                    ได้ RATE รายครึ่งปี = 5.64% ดังนั้น annualized YTM = 5.64% x 2 = 11.28% [cite: 217]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 6 [cite: 44]</span>
+                <p>ข้อความใดเป็นจริงเกี่ยวกับการใช้ Machine Learning (ML): [cite: 45]</p>
+                <ul class="options-list">
+                    <li>A. เทคนิคบางอย่างถูกเรียกว่า "Black Box" เพราะอคติของข้อมูล [cite: 46]</li>
+                    <li>B. ไม่จำเป็นต้องใช้การตัดสินใจของมนุษย์เพราะอัลกอริทึมเรียนรู้ตลอดเวลา [cite: 47]</li>
+                    <li>C. ข้อมูลฝึกสอน (Training data) อาจถูกเรียนรู้ละเอียดเกินไป ส่งผลให้การทำนายไม่แม่นยำเมื่อใช้กับชุดข้อมูลอื่น [cite: 48]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> เรียกว่า Overfitting ซึ่งเกิดขึ้นเมื่อโมเดลเรียนรู้ชุดข้อมูลเป้าหมายแม่นยำเกินไปจนรวมเอา Noise เข้าไปด้วย ทำให้ไม่สามารถทำนายผลลัพธ์ในชุดข้อมูลอื่นได้อย่างถูกต้อง [cite: 221-223]
+                </div>
             </div>
         </div>
 
-        <div class="question-card">
-            <div class="question-text">ข้อ 3. Stewart ได้รับการว่าจ้างจาก Goodner Industries, Inc. เพื่อบริหารกองทุนบำเหน็จบำนาญ หน้าที่ด้านความซื่อสัตย์ (Loyalty), ความรอบคอบ (Prudence), และการดูแลเอาใจใส่ (Care) ของ Stewart นั้นมีต่อใคร:</div>
-            <ul class="options">
-                <li>A. ฝ่ายบริหารของ Goodner</li>
-                <li>B. ผู้เข้าร่วมและผู้รับผลประโยชน์ของแผนบำนาญ Goodner</li>
-                <li>C. ผู้ถือหุ้นของ Goodner</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ B</strong>: ภายใต้มาตรฐาน III(A) Loyalty, Prudence, and Care สมาชิกและผู้สมัครที่บริหารกองทุนบำเหน็จบำนาญของบริษัทมีหน้าที่เหล่านี้ต่อผู้เข้าร่วมและผู้รับผลประโยชน์ของแผนบำนาญ ไม่ใช่ฝ่ายบริหารหรือผู้ถือหุ้นของบริษัท
+        <div class="topic-group">
+            <div class="topic-title">เศรษฐศาสตร์ [cite: 49]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 7 [cite: 50]</span>
+                <p>บริษัทมีต้นทุนผันแปรทั้งหมด 4 ล้าน USD และต้นทุนคงที่ 3 ล้าน USD บริษัทจะยังอยู่ในตลาดในระยะยาวหากรายได้รวมอย่างน้อยคือ: [cite: 51, 52]</p>
+                <ul class="options-list">
+                    <li>A. 3.0 ล้าน USD [cite: 53]</li>
+                    <li>B. 4.5 ล้าน USD [cite: 54]</li>
+                    <li>C. 7.0 ล้าน USD [cite: 55]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> ในระยะยาว บริษัทจะอยู่ในตลาดได้หากรายได้รวมเท่ากับหรือมากกว่าต้นทุนรวม (ต้นทุนผันแปร 4 ล้าน + ต้นทุนคงที่ 3 ล้าน = 7 ล้าน USD) [cite: 225, 226]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 8 [cite: 56]</span>
+                <p>ข้อใดกล่าวถึงความร่วมมือทางการเมืองของประเทศได้ถูกต้องที่สุด? [cite: 57]</p>
+                <ul class="options-list">
+                    <li>A. หากประเทศอยู่ในความขัดแย้งทางทหาร จะมีต้นทุนความร่วมมือที่สูงขึ้น [cite: 58]</li>
+                    <li>B. ประเทศที่มีทรัพยากรภายในน้อยมักไม่พึ่งพาความร่วมมือทางการเมือง [cite: 59]</li>
+                    <li>C. การจัดลำดับความสำคัญของผลประโยชน์ไม่ได้กำหนดระดับความร่วมมือ [cite: 60]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> หากประเทศมีส่วนร่วมในความขัดแย้งทางทหาร ต้นทุนในการร่วมมือจะสูงขึ้น [cite: 228]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 9 [cite: 62]</span>
+                <p>ผู้บริหารจากสวิตเซอร์แลนด์เช็คอินโรงแรมในสเปน และได้รับแจ้งว่า 1 EUR แลกได้ 1.2983 CHF จากมุมมองของผู้บริหาร อัตราแลกเปลี่ยนแบบอ้อม (Indirect Quote) คือ: [cite: 63, 64]</p>
+                <ul class="options-list">
+                    <li>A. 0.7702 EUR ต่อ 1 CHF [cite: 65]</li>
+                    <li>B. 0.7702 CHF ต่อ 1 EUR [cite: 66]</li>
+                    <li>C. 1.2983 EUR ต่อ 1 CHF [cite: 67]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> อัตราแลกเปลี่ยนแบบอ้อมคือการนำเงินตราต่างประเทศเป็นหน่วยราคา และเงินในประเทศ (CHF) เป็นหน่วยฐาน ดังนั้นต้องคำนวณเป็น EUR/CHF คือ (1/1.2983) = 0.7702 [cite: 232-234]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">ผู้ออกตราสารของบริษัท [cite: 68]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 10 [cite: 69]</span>
+                <p>รูปแบบองค์กรใดที่เจ้าของมีความรับผิดชอบต่อหนี้สินทางธุรกิจน้อยที่สุด? [cite: 70]</p>
+                <ul class="options-list">
+                    <li>A. ห้างหุ้นส่วนสามัญ (General partnership) [cite: 71]</li>
+                    <li>B. บริษัทจำกัด (Private limited company) [cite: 72]</li>
+                    <li>C. กิจการเจ้าของคนเดียว (Sole proprietorship) [cite: 73]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> ในบริษัทจำกัด ความรับผิดชอบของผู้ถือหุ้นจะจำกัดอยู่ที่มูลค่าของส่วนได้เสียในความเป็นเจ้าของเท่านั้น [cite: 237]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 11 [cite: 74]</span>
+                <p>บริษัท Keown กำลังประสบปัญหาด้านสภาพคล่อง แนวโน้มใดที่ไม่ส่งผลเสียต่อสภาพคล่องของบริษัท? [cite: 75, 79]</p>
+                <ul class="options-list">
+                    <li>A. การเพิ่มขึ้นของระยะเวลาเก็บหนี้เฉลี่ย (Average days sales outstanding) [cite: 80]</li>
+                    <li>B. การเพิ่มขึ้นของระยะเวลาถือครองสินค้าคงคลัง (Days of inventory on hand) [cite: 81]</li>
+                    <li>C. การเพิ่มวงเงินสินเชื่อโดยผู้ให้กู้ [cite: 82]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> การเพิ่มวงเงินสินเชื่อไม่ใช่ปัจจัยที่ฉุดสภาพคล่อง (Pull on liquidity) แต่เป็นการเพิ่มช่องทางสภาพคล่องให้แก่บริษัท [cite: 241]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 12 [cite: 84]</span>
+                <p>บริษัทที่ขายสินค้าในตลาดที่มีคู่แข่งจำนวนมากและสินค้าไม่มีความแตกต่างมักจะเรียกว่า ____ ในขณะที่บริษัทที่ขายสินค้าที่มีความโดดเด่นและมีคู่แข่งน้อยมักจะมี ____ [cite: 85-89]</p>
+                <ul class="options-list">
+                    <li>A. Crowdsourcing; Bundling [cite: 90]</li>
+                    <li>B. Price takers (ผู้รับราคา); Pricing power (อำนาจในการตั้งราคา) [cite: 91]</li>
+                    <li>C. Omnichannel; Direct sales [cite: 92]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> ตลาดที่มีคู่แข่งมากและสินค้าเหมือนกันจะมีโครงสร้างแบบการแข่งขันสมบูรณ์ (Price takers) ส่วนสินค้าที่แตกต่างและคู่แข่งน้อยจะมีอำนาจในการตั้งราคา [cite: 245]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">การวิเคราะห์งบการเงิน [cite: 93]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 13 [cite: 94]</span>
+                <p>บริษัท Sublyme รายงานกำไรสุทธิ 200 ล้าน USD และหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนัก 50,000,000 หุ้น มีหุ้นบุริมสิทธิแปลงสภาพ 2,000,000 หุ้น จ่ายเงินปันผลต่อปี 5 USD ต่อหุ้น โดยหุ้นบุริมสิทธิ 1 หุ้นแปลงเป็นหุ้นสามัญได้ 2 หุ้น ค่า EPS ปรับลด (Diluted EPS) ใกล้เคียงกับ: [cite: 95-97]</p>
+                <ul class="options-list">
+                    <li>A. 3.52 USD [cite: 98]</li>
+                    <li>B. 3.65 USD [cite: 99]</li>
+                    <li>C. 3.70 USD [cite: 100]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> คำนวณ Diluted EPS = กำไรสุทธิ / (หุ้นสามัญเดิม + หุ้นที่จะเกิดจากการแปลงสภาพ) <br>
+                    <span class="math">= 200,000,000 / [50,000,000 + (2,000,000 x 2)] = 3.70 USD</span> [cite: 247]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 14 [cite: 101]</span>
+                <p>ร้านหนังสือใช้มาตรฐาน IFRS สินค้าคงเหลือเคยถูกปรับลดมูลค่า (Write-down) เหลือ 550,000 GBP ต่อมาพบว่าหนึ่งในหนังสือเป็นของสะสมหายากและมีมูลค่าประเมิน 3 ล้าน GBP (ราคาทุนเดิม 1,000,000 GBP) สินค้าคงเหลือจะแสดงในงบดุลที่มูลค่าเท่าใด: [cite: 102-105]</p>
+                <ul class="options-list">
+                    <li>A. 550,000 GBP [cite: 106]</li>
+                    <li>B. 1,000,000 GBP [cite: 107]</li>
+                    <li>C. 3,000,000 GBP [cite: 108]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> ภายใต้ IFRS การกลับรายการปรับลดมูลค่าทำได้หาก NRV เพิ่มขึ้น แต่ต้องไม่เกินราคาทุนเดิม ดังนั้นจึงบันทึกที่ 1,000,000 GBP [cite: 250-252]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 15 [cite: 109]</span>
+                <p>บริษัท Michaels มีมูลค่าตามบัญชีของลูกหนี้การค้า 3,500,000 USD และมีฐานภาษี (Tax base) 5,000,000 USD บริษัทจะรับรู้สิ่งใด: [cite: 110-112]</p>
+                <ul class="options-list">
+                    <li>A. สินทรัพย์ภาษีเงินได้รอการตัดบัญชี (Deferred tax asset) [cite: 113]</li>
+                    <li>B. หนี้สินภาษีเงินได้รอการตัดบัญชี (Deferred tax liability) [cite: 114]</li>
+                    <li>C. ไม่มีการรับรู้ทั้งสินทรัพย์และหนี้สินภาษีเงินได้รอการตัดบัญชี [cite: 115]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> เนื่องจากมูลค่าตามบัญชีน้อยกว่าฐานภาษีสำหรับสินทรัพย์นี้ ผลต่างชั่วคราวนี้จะทำให้เกิดสินทรัพย์ภาษีเงินได้รอการตัดบัญชี [cite: 254]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">การลงทุนในตราสารทุน [cite: 117]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 16 [cite: 118]</span>
+                <p>ข้อความใดเกี่ยวกับกองทุนรวมดัชนีจดทะเบียนซื้อขายในตลาดหลักทรัพย์ (ETF) ถูกต้องที่สุด? [cite: 119]</p>
+                <ul class="options-list">
+                    <li>A. ETF ไม่มีการค้ำประกันโดยสินทรัพย์ใดๆ [cite: 120]</li>
+                    <li>B. บริษัทจัดการลงทุนที่สร้าง ETF คือตัวกลางทางการเงิน (Financial intermediaries) [cite: 121]</li>
+                    <li>C. ต้นทุนการซื้อขายหุ้น ETF สูงกว่าต้นทุนการซื้อขายสินทรัพย์อ้างอิงรวมกันอย่างมาก [cite: 122]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> บริษัทจัดการลงทุนที่สร้าง ETF ถือเป็นตัวกลางทางการเงิน [cite: 258]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 17 [cite: 123]</span>
+                <p>ดัชนีตลาดหลักทรัพย์ (Security market indexes) คือ: [cite: 124]</p>
+                <ul class="options-list">
+                    <li>A. สิ่งที่ถูกสร้างและบริหารจัดการเหมือนพอร์ตการลงทุน [cite: 125]</li>
+                    <li>B. เครื่องมือที่เปลี่ยนกันได้ง่ายเพื่อวัดผลตอบแทนของสินทรัพย์ต่างประเภทกัน [cite: 126]</li>
+                    <li>C. สิ่งที่ถูกประเมินมูลค่าสม่ำเสมอโดยใช้ราคาตลาดจริงของหลักทรัพย์ที่เป็นส่วนประกอบ [cite: 127]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> ดัชนีตลาดหลักทรัพย์ถูกสร้างและบริหารจัดการในลักษณะเดียวกับพอร์ตการลงทุน [cite: 262]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 18 [cite: 128]</span>
+                <p>ภายใต้สมมติฐานตลาดมีประสิทธิภาพ (Efficient Market Hypothesis) หากราคาหลักทรัพย์สะท้อนเพียงราคาในอดีตและข้อมูลปริมาณการซื้อขาย ตลาดนั้นจัดว่าเป็น: [cite: 129]</p>
+                <ul class="options-list">
+                    <li>A. มีประสิทธิภาพในระดับอ่อน (Weak-form efficient) [cite: 130]</li>
+                    <li>B. มีประสิทธิภาพในระดับสูง (Strong-form efficient) [cite: 131]</li>
+                    <li>C. มีประสิทธิภาพในระดับกึ่งสูง (Semi-strong-form efficient) [cite: 132]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> ระดับอ่อน (Weak-form) นิยามว่าเป็นตลาดที่ราคาสะท้อนข้อมูลการซื้อขายในตลาดทั้งหมด ซึ่งรวมถึงราคาในอดีตและปริมาณการซื้อขาย [cite: 264]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">ตราสารหนี้ [cite: 133]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 19 [cite: 134]</span>
+                <p>ข้อยกเว้นสำหรับผลกระทบของอายุคงเหลือ (Maturity effect) มีอยู่ในตราสารหนี้ที่: [cite: 135]</p>
+                <ul class="options-list">
+                    <li>A. อายุยาว, จ่ายคูปองต่ำ และซื้อขายในราคาต่ำกว่าพาร์ (Discount) [cite: 136]</li>
+                    <li>B. อายุสั้น, จ่ายคูปองสูง และซื้อขายในราคาต่ำกว่าพาร์ (Discount) [cite: 137]</li>
+                    <li>C. อายุยาว, จ่ายคูปองสูง และซื้อขายในราคาสูงกว่าพาร์ (Premium) [cite: 138]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> ข้อยกเว้นของ Maturity effect เกิดขึ้นได้ยากและพบเฉพาะในหุ้นกู้อายุยาวที่จ่ายคูปองต่ำ (แต่ไม่ใช่ zero-coupon) และขายแบบ Discount [cite: 266]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 20 [cite: 139]</span>
+                <p>กำหนดให้พันธบัตรสหรัฐอายุ 5 ปี ราคา 50,000,000 USD มีสัญญา Repo 45 วัน อัตรา Repo 0.375% (ใช้ปีละ 360 วัน) ราคาซื้อคืน (Repurchase price) ใกล้เคียงกับ: [cite: 140-143]</p>
+                <ul class="options-list">
+                    <li>A. 50,015,625 USD [cite: 144]</li>
+                    <li>B. 50,023,438 USD [cite: 145]</li>
+                    <li>C. 50,187,500 USD [cite: 146]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> คำนวณดังนี้: <br>
+                    <span class="math">50,000,000 x [1 + (0.00375 x 45/360)] = 50,023,438 USD</span> [cite: 270]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 21 [cite: 147]</span>
+                <p>ข้อความใดเกี่ยวกับผลิตภัณฑ์การแปลงสินทรัพย์เป็นหลักทรัพย์ (Securitized products) ถูกต้อง? [cite: 148]</p>
+                <ul class="options-list">
+                    <li>A. Credit tranching ให้การคุ้มครองสินเชื่อสำหรับชั้น Equity [cite: 149]</li>
+                    <li>B. Pass-through securities เป็นโครงสร้างที่ง่ายที่สุดและผู้ออกยังคงถือสินทรัพย์อ้างอิงไว้ [cite: 150]</li>
+                    <li>C. ในการทำ Securitization ที่แท้จริง กลุ่มสินทรัพย์อ้างอิงจะถูกย้ายออกจากงบดุลไปยังนิติบุคคลเฉพาะกิจ (Independent legal entity) [cite: 151]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> ในกระบวนการแปลงสินทรัพย์เป็นหลักทรัพย์ สินทรัพย์จะถูกโอนย้ายไปยังนิติบุคคลที่แยกต่างหากซึ่งจะเป็นผู้ออกตราสารหนี้ที่มีสินทรัพย์เหล่านั้นหนุนหลัง [cite: 279]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">ตราสารอนุพันธ์ [cite: 152]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 22 [cite: 153]</span>
+                <p>หากผู้ออกตราสารเข้าทำสัญญาอนุพันธ์นอกตลาด (OTC) ที่มีการชำระบัญชีผ่านตัวกลาง (Centrally cleared) ความเสี่ยงใดที่ผู้ออกตราสารจะกังวลมากที่สุด? [cite: 154]</p>
+                <ul class="options-list">
+                    <li>A. ความเสี่ยงด้านอัตราดอกเบี้ย [cite: 155]</li>
+                    <li>B. ความเสี่ยงด้านคู่สัญญา (Counterparty credit risk) [cite: 156]</li>
+                    <li>C. ความเสี่ยงเชิงระบบ (Systemic risk) [cite: 157]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> เนื่องจากคู่สัญญา (CCP) รับความเสี่ยงด้านเครดิตไปทั้งหมด ผู้ร่วมตลาดจึงกังวลที่สุดว่า CCP จะสามารถทำตามภาระผูกพันในทุกสัญญาได้หรือไม่ ซึ่งเป็นเรื่องของความเสี่ยงเชิงระบบ [cite: 283]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 23 [cite: 160]</span>
+                <p>ราคาล่วงหน้า (Futures price) 1 ปีของหุ้นที่มีราคาปัจจุบัน 125 EUR และมีการจ่ายปันผล 2.50 EUR เมื่อครบกำหนด โดยอัตราดอกเบี้ยปลอดความเสี่ยงคือ 1% จะใกล้เคียงกับ: [cite: 161]</p>
+                <ul class="options-list">
+                    <li>A. 123.75 EUR [cite: 162]</li>
+                    <li>B. 122.50 EUR [cite: 163]</li>
+                    <li>C. 126.25 EUR [cite: 164]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> คำนวณจากสูตร No-arbitrage: <br>
+                    1. หา PV ของเงินปันผล: <span class="math">2.50 / 1.01 = 2.48</span> <br>
+                    2. ราคาล่วงหน้า: <span class="math">(125 - 2.48) x 1.01 = 123.75 EUR</span> [cite: 287-291]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 24 [cite: 165]</span>
+                <p>ข้อใดอธิบายสิทธิเรียกร้องของผู้ถือหุ้นในรูปแบบของผลตอบแทนออปชัน (Option payoff) ได้ดีที่สุด? [cite: 166]</p>
+                <ul class="options-list">
+                    <li>A. เหมือนผลตอบแทนของ Put option บนมูลค่าบริษัท [cite: 167]</li>
+                    <li>B. เหมือนผลตอบแทนของ Covered call option บนมูลค่าบริษัท [cite: 168]</li>
+                    <li>C. เหมือนผลตอบแทนของ Call option บนมูลค่าบริษัท [cite: 169]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> ผลตอบแทนของผู้ถือหุ้นมีลักษณะคล้ายกับ Call option บนมูลค่ารวมของบริษัท [cite: 293]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">การลงทุนทางเลือก [cite: 170]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 25 [cite: 171]</span>
+                <p>เหตุใดการลงทุนในสินค้าโภคภัณฑ์ (Commodity) จึงถือว่าเป็นการป้องกันความเสี่ยงจากเงินเฟ้อ? [cite: 172]</p>
+                <ul class="options-list">
+                    <li>A. ผลตอบแทนขับเคลื่อนโดยราคาสินค้าโภคภัณฑ์ และเงินเฟ้อก็สะท้อนการเปลี่ยนแปลงของราคาเหล่านั้น [cite: 173]</li>
+                    <li>B. ราคาสินค้าโภคภัณฑ์เพิ่มขึ้นหลังจากอัตราเงินเฟ้อเพิ่มขึ้น [cite: 174]</li>
+                    <li>C. การคาดการณ์เงินเฟ้อที่สูงขึ้นทำให้ราคาสินค้าโภคภัณฑ์เพิ่มขึ้น [cite: 175]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> ราคาสินค้าโภคภัณฑ์เป็นส่วนประกอบสำคัญของราคาผู้บริโภค (เช่น อาหารและพลังงาน) ดังนั้นอัตราเงินเฟ้อจึงรวมผลกระทบของราคาเหล่านี้ไว้ด้วย [cite: 295, 296]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 26 [cite: 176]</span>
+                <p>ใครเป็นผู้รับผิดชอบในการบริหารพอร์ตโฟลิโอของ Fund of Hedge Funds? [cite: 177]</p>
+                <ul class="options-list">
+                    <li>A. Accredited investor (นักลงทุนรายใหญ่) [cite: 178]</li>
+                    <li>B. General partner (หุ้นส่วนทั่วไป) [cite: 179]</li>
+                    <li>C. Limited partner (หุ้นส่วนจำกัด) [cite: 180]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> General partner เป็นผู้รับผิดชอบในการคัดเลือก Hedge funds เข้ามาในพอร์ตของ Fund of Hedge Funds [cite: 300]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 27 [cite: 181]</span>
+                <p>นักขุดคริปโทเคอร์เรนซีสามารถรับสินทรัพย์ดิจิทัลใหม่ได้โดย: [cite: 182]</p>
+                <ul class="options-list">
+                    <li>A. แก้ปริศนาอัลกอริทึมที่ซับซ้อนภายใต้โปรโตคอล PoS [cite: 183]</li>
+                    <li>B. การวางเงินเดิมพัน (Staking) ภายใต้โปรโตคอล PoW [cite: 184]</li>
+                    <li>C. การตรวจสอบและบันทึกธุรกรรมลงในบล็อกเชนโดยไม่คำนึงถึงโปรโตคอลฉันทามติที่ใช้ [cite: 185]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> ไม่ว่าจะเป็น PoW หรือ PoS การตรวจสอบธุรกรรมหรือการ "ขุด" จะได้รับรางวัลเป็นสินทรัพย์ดิจิทัลใหม่เสมอ [cite: 303, 304]
+                </div>
+            </div>
+        </div>
+
+        <div class="topic-group">
+            <div class="topic-title">การบริหารพอร์ตโฟลิโอ [cite: 186]</div>
+            
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 28 [cite: 187]</span>
+                <p>ในกระบวนการบริหารพอร์ตโฟลิโอ การจัดสรรสินทรัพย์ (Asset allocation) ถูกกำหนดในขั้นตอนใด: [cite: 188]</p>
+                <ul class="options-list">
+                    <li>A. ขั้นตอนการวางแผน (Planning) [cite: 189]</li>
+                    <li>B. ขั้นตอนการรับข้อมูลย้อนกลับ (Feedback) [cite: 190]</li>
+                    <li>C. ขั้นตอนการดำเนินการ (Execution) [cite: 191]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ C:</strong> การจัดสรรสินทรัพย์เป้าหมายจะเกิดขึ้นในขั้นตอนการดำเนินการ (Execution) ของกระบวนการบริหารพอร์ตโฟลิโอ [cite: 308]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 29 [cite: 192]</span>
+                <p>ลูกค้าที่เป็นกรรมการบริษัทมหาชนถูกสั่งห้ามซื้อขายหุ้นบริษัทตนเองในช่วงเวลาหนึ่ง การระบุข้อจำกัดนี้ในนโยบายการลงทุน (IPS) ควรทำอย่างไร: [cite: 193, 194]</p>
+                <ul class="options-list">
+                    <li>A. ไม่เกี่ยวข้องกับ IPS [cite: 194]</li>
+                    <li>B. ควรระบุไว้ใน IPS [cite: 195]</li>
+                    <li>C. ทำให้ผู้จัดการพอร์ตทำงานกับลูกค้าคนนี้ไม่ได้เพราะผิดกฎหมาย [cite: 196]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ B:</strong> IPS ควรระบุข้อจำกัดนี้ไว้เพื่อไม่ให้ผู้จัดการพอร์ตเผลอไปซื้อขายหุ้นตัวนั้นในนามของลูกค้าโดยไม่ได้ตั้งใจ [cite: 312]
+                </div>
+            </div>
+
+            <div class="question-box">
+                <span class="q-number">คำถามที่ 30 [cite: 197]</span>
+                <p>ลำดับเหตุการณ์ที่ถูกต้องสำหรับการกำกับดูแลความเสี่ยง (Risk governance) ทั่วทั้งองค์กรคือข้อใด: [cite: 198, 199]</p>
+                <ul class="options-list">
+                    <li>A. กำหนดความเสี่ยงที่ยอมรับได้ (Tolerance) -> จัดสรรงบประมาณความเสี่ยง (Budgeting) -> วัดระดับความเสี่ยงที่เผชิญ (Exposures) [cite: 200]</li>
+                    <li>B. วัดระดับความเสี่ยงที่เผชิญ -> กำหนดความเสี่ยงที่ยอมรับได้ -> จัดสรรงบประมาณความเสี่ยง [cite: 201]</li>
+                    <li>C. จัดสรรงบประมาณความเสี่ยง -> วัดระดับความเสี่ยงที่เผชิญ -> กำหนดความเสี่ยงที่ยอมรับได้ [cite: 202]</li>
+                </ul>
+                <button class="btn-answer" onclick="toggleAnswer(this)">ดูคำอธิบาย</button>
+                <div class="explanation">
+                    <strong>ตอบข้อ A:</strong> ต้องเริ่มจากการกำหนด Tolerance ก่อน เพื่อเป็นเข็มทิศในการจัดสรรงบประมาณความเสี่ยง แล้วจึงนำไปวัดผลเปรียบเทียบกับความเสี่ยงจริงที่เกิดขึ้น [cite: 314-316]
+                </div>
             </div>
         </div>
     </div>
-
-    <div class="topic-section">
-        <div class="topic-header">Quantitative Methods (วิธีการเชิงปริมาณ)</div>
-        
-        <div class="question-card">
-            <div class="question-text">ข้อ 4. นักลงทุนซื้อหุ้น 100 หุ้นในราคา 34.50 ดอลลาร์สหรัฐต่อหุ้นเมื่อต้นไตรมาส หากนักลงทุนขายหุ้นทั้งหมดในราคา 30.50 ดอลลาร์สหรัฐต่อหุ้นหลังจากได้รับเงินปันผล 51.55 ดอลลาร์สหรัฐเมื่อสิ้นไตรมาส อัตราผลตอบแทนจากการถือครอง (Holding Period Return) ของนักลงทุนจะใกล้เคียงกับค่าใดที่สุด:</div>
-            <ul class="options">
-                <li>A. -13.0 เปอร์เซ็นต์</li>
-                <li>B. -11.6 เปอร์เซ็นต์</li>
-                <li>C. -10.1 เปอร์เซ็นต์</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ C</strong>: คำนวณได้ดังนี้ <br>
-                R = [(3,050 - 3,450) + 51.55] / 3,450 = -10.1% <br>
-                ผลตอบแทนนี้ประกอบด้วย Dividend Yield 1.49% (51.55/3,450) และ Capital Loss -11.59% (-400/3,450)
-            </div>
-        </div>
-
-        <div class="question-card">
-            <div class="question-text">ข้อ 5. Grupo Ignacia ออกหุ้นกู้อายุ 10 ปีเมื่อ 4 ปีที่แล้ว หุ้นกู้จ่ายดอกเบี้ย (Coupon) 10.7% ต่อปีแบบรายครึ่งปี และราคาปัจจุบันคือ 97.50 ต่อนามบัตร 100 หน่วย ค่า YTM (Yield to Maturity) ของหุ้นกู้นี้ใกล้เคียงกับ:</div>
-            <ul class="options">
-                <li>A. 11.28 เปอร์เซ็นต์</li>
-                <li>B. 11.50 เปอร์เซ็นต์</li>
-                <li>C. 11.71 เปอร์เซ็นต์</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ A</strong>: คำนวณโดยใช้ฟังก์ชัน RATE: <br>
-                N = 12 (6 ปีที่เหลือ x 2), PMT = 5.35 (10.7/2), PV = -97.50, FV = 100 <br>
-                จะได้ RATE รายครึ่งปี = 5.64% ดังนั้น YTM ต่อปี = 5.64% x 2 = 11.28%
-            </div>
-        </div>
-
-        <div class="question-card">
-            <div class="question-text">ข้อ 6. ข้อความใดต่อไปนี้เป็นจริงเกี่ยวกับการใช้ Machine Learning (ML):</div>
-            <ul class="options">
-                <li>A. เทคนิคบางอย่างถูกเรียกว่า "Black Box" เนื่องจากอคติของข้อมูล</li>
-                <li>B. ไม่จำเป็นต้องใช้การตัดสินใจของมนุษย์เพราะอัลกอริทึมเรียนรู้อย่างต่อเนื่อง</li>
-                <li>C. ข้อมูลที่ใช้สอน (Training data) อาจถูกเรียนรู้ละเอียดเกินไป ส่งผลให้การทำนายไม่แม่นยำเมื่อใช้กับชุดข้อมูลอื่น</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ C</strong>: สิ่งนี้เรียกว่า Overfitting ซึ่งเกิดขึ้นเมื่อโมเดลเรียนรู้ข้อมูลสอน (Input) และเป้าหมายแม่นยำเกินไปจนรวมเอา "Noise" เข้าไปด้วย ทำให้ไม่สามารถทำนายข้อมูลชุดใหม่ได้อย่างถูกต้อง
-            </div>
-        </div>
-    </div>
-
-    <div class="topic-section">
-        <div class="topic-header">Economics (เศรษฐศาสตร์)</div>
-        <div class="question-card">
-            <div class="question-text">ข้อ 7. บริษัทมีต้นทุนผันแปรทั้งหมด 4 ล้านดอลลาร์ และต้นทุนคงที่ 3 ล้านดอลลาร์ บริษัทจะยังคงอยู่ในตลาดในระยะยาวหากรายได้รวมอย่างน้อยคือ:</div>
-            <ul class="options">
-                <li>A. 3.0 ล้านดอลลาร์</li>
-                <li>B. 4.5 ล้านดอลลาร์</li>
-                <li>C. 7.0 ล้านดอลลาร์</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ C</strong>: ในระยะยาว บริษัทจะอยู่รอดได้หากรายได้รวมเท่ากับหรือมากกว่าต้นทุนรวม (Total Cost = Variable + Fixed = 4 + 3 = 7 ล้านดอลลาร์)
-            </div>
-        </div>
-    </div>
-
-    <div class="topic-section">
-        <div class="topic-header">Corporate Issuers (ผู้ออกตราสารของบริษัท)</div>
-        <div class="question-card">
-            <div class="question-text">ข้อ 10. รูปแบบการจัดตั้งองค์กรใดที่มีความรับผิดชอบของเจ้าของต่อหนี้สินทางธุรกิจน้อยที่สุด?</div>
-            <ul class="options">
-                <li>A. ห้างหุ้นส่วนสามัญ (General partnership)</li>
-                <li>B. บริษัทจำกัด (Private limited company)</li>
-                <li>C. กิจการเจ้าของคนเดียว (Sole proprietorship)</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ B</strong>: ในบริษัทจำกัด ความรับผิดชอบของเจ้าของ (ผู้ถือหุ้น) จะจำกัดอยู่เพียงมูลค่าของส่วนที่ลงทุนเท่านั้น ต่างจากห้างหุ้นส่วนสามัญและเจ้าของคนเดียวที่เจ้าของต้องรับผิดชอบหนี้สินเป็นการส่วนตัวทั้งหมด
-            </div>
-        </div>
-    </div>
-
-    <div class="topic-section">
-        <div class="topic-header">Financial Statement Analysis (การวิเคราะห์งบการเงิน)</div>
-        <div class="question-card">
-            <div class="question-text">ข้อ 14. ภายใต้มาตรฐาน IFRS หากสินค้าคงเหลือเคยถูกปรับลดมูลค่าลงเหลือ 550,000 ปอนด์ แต่ต่อมาพบว่าสินค้าเป็นของสะสมหายากและมีมูลค่าประเมิน 3 ล้านปอนด์ (ราคาทุนเดิมคือ 1,000,000 ปอนด์) สินค้าคงเหลือจะแสดงในงบแสดงฐานะการเงินด้วยมูลค่าเท่าใด:</div>
-            <ul class="options">
-                <li>A. 550,000 ปอนด์</li>
-                <li>B. 1,000,000 ปอนด์</li>
-                <li>C. 3,000,000 ปอนด์</li>
-            </ul>
-            <button class="show-answer-btn" onclick="toggleAnswer(this)">ดูเฉลย</button>
-            <div class="answer-block">
-                <strong>คำตอบคือ B</strong>: ภายใต้ IFRS อนุญาตให้กลับรายการปรับลดมูลค่าได้หากมูลค่าสุทธิที่จะได้รับเพิ่มขึ้น แต่ต้องไม่เกิน "ราคาทุนเดิม" (Lower of cost or NRV) ดังนั้นจึงบันทึกได้สูงสุดที่ราคาทุนคือ 1,000,000 ปอนด์
-            </div>
-        </div>
-    </div>
-
 </div>
 
 <footer>
-    <p>© 2025 CFA Institute. แปลเพื่อการศึกษาเท่านั้น</p>
-    <p>Deployed on GitHub Pages Template</p>
+    <p>© 2025 CFA Institute. All rights reserved. [cite: 10, 317]</p>
+    <p>จัดทำเพื่อการศึกษาและเตรียมตัวสอบ CFA Level I</p>
 </footer>
 
 <script>
     function toggleAnswer(btn) {
-        const answer = btn.nextElementSibling;
-        if (answer.style.display === "block") {
-            answer.style.display = "none";
-            btn.innerText = "ดูเฉลย";
+        const exp = btn.nextElementSibling;
+        if (exp.style.display === "block") {
+            exp.style.display = "none";
+            btn.innerText = "ดูคำอธิบาย";
         } else {
-            answer.style.display = "block";
-            btn.innerText = "ปิดเฉลย";
+            exp.style.display = "block";
+            btn.innerText = "ปิดคำอธิบาย";
         }
     }
 </script>
